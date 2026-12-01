@@ -1171,7 +1171,7 @@ document.addEventListener('click',function(e){var t=e.target;if(t&&t.id&&/Modal$
 
 /* ===== FCM push ===== */
 const FB_CFG={apiKey:"AIzaSyApGIRiL5B-xzSlUyrmtdQK5cFC1pNrbug",authDomain:"sattvic-fcm.firebaseapp.com",projectId:"sattvic-fcm",messagingSenderId:"645560806855",appId:"1:645560806855:web:327f946f7a212ad76cfde2"};
-const VAPID="PASTE_VAPID_KEY";
+const VAPID="BG3Emx8sTAE896yByV97vGmYiqdGXby8-9ZrAexAHnVBHQjNlqt8Ji46BlYrEdqb7UHzTiSjlksi8yIYSNTmZTY";
 function loadFb(){return new Promise(function(r){if(window.firebase&&firebase.messaging)return r();var a=document.createElement('script');a.src='https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js';a.onload=function(){var b=document.createElement('script');b.src='https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js';b.onload=r;document.head.appendChild(b)};document.head.appendChild(a)})}
 async function enablePush(silent){
  try{if(VAPID.indexOf('PASTE')===0){if(!silent)showToast('Add Firebase keys first','error');return}
