@@ -10,8 +10,8 @@ self.addEventListener('push', function (event) {
   var p = d.data || d.notification || d;
   event.waitUntil(self.registration.showNotification(p.title || 'Sattvic Nature Cure', {
     body: p.body || '',
-    icon: 'sattvicadmin.png',
-    badge: 'sattvicadmin.png',
+    icon: 'sattvicwhite.png',
+    badge: 'sattvicwhite.png',
     tag: p.tag || ('snc-' + Date.now()),
     renotify: true,
     data: { page: p.page || '' }
